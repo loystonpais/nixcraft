@@ -1,5 +1,7 @@
 ## enable
 
+
+
 Whether to enable nixcraft\.
 
 
@@ -24,7 +26,7 @@ true
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/nixcraft\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/nixcraft.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/nixcraft\.nix, via option nixcraft\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/nixcraft.nix, via option nixcraft.module)
 
 
 
@@ -38,7 +40,7 @@ This option has no description\.
 strings concatenated with “\\n”
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/nixcraft\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/nixcraft.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/nixcraft\.nix, via option nixcraft\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/nixcraft.nix, via option nixcraft.module)
 
 
 
@@ -54,7 +56,7 @@ This option has no description\.
 submodule
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/nixcraft\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/nixcraft.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/nixcraft\.nix, via option nixcraft\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/nixcraft.nix, via option nixcraft.module)
 
 
 
@@ -78,7 +80,7 @@ null
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.client\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.client.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/client\.nix, via option nixcraft\.client\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/client.nix, via option nixcraft.client.module)
 
 
 
@@ -102,7 +104,7 @@ absolute path
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.client\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.client.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/client\.nix, via option nixcraft\.client\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/client.nix, via option nixcraft.client.module)
 
 
 
@@ -118,7 +120,7 @@ This option has no description\.
 attribute set of (submodule)
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.client\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.client.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/client\.nix, via option nixcraft\.client\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/client.nix, via option nixcraft.client.module)
 
 
 
@@ -150,7 +152,7 @@ true
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.clientInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.clientInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/client\.nix, via option nixcraft\.client\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/client.nix, via option nixcraft.client.instance.module)
 
 
 
@@ -182,7 +184,7 @@ true
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.clientInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.clientInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/client\.nix, via option nixcraft\.client\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/client.nix, via option nixcraft.client.instance.module)
 
 
 
@@ -214,7 +216,7 @@ true
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.clientInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.clientInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/client\.nix, via option nixcraft\.client\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/client.nix, via option nixcraft.client.instance.module)
 
 
 
@@ -246,7 +248,7 @@ true
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.clientInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.clientInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/client\.nix, via option nixcraft\.client\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/client.nix, via option nixcraft.client.instance.module)
 
 
 
@@ -278,7 +280,7 @@ true
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.clientInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.clientInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/client\.nix, via option nixcraft\.client\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/client.nix, via option nixcraft.client.instance.module)
 
 
 
@@ -310,7 +312,7 @@ true
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.clientInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.clientInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/client\.nix, via option nixcraft\.client\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/client.nix, via option nixcraft.client.instance.module)
 
 
 
@@ -326,7 +328,7 @@ This option has no description\.
 submodule
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.clientInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.clientInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/client\.nix, via option nixcraft\.client\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/client.nix, via option nixcraft.client.instance.module)
 
 
 
@@ -350,7 +352,7 @@ null
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.clientInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.clientInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/client\.nix, via option nixcraft\.client\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/client.nix, via option nixcraft.client.instance.module)
 
 
 
@@ -374,7 +376,7 @@ null
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.clientInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.clientInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/client\.nix, via option nixcraft\.client\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/client.nix, via option nixcraft.client.instance.module)
 
 
 
@@ -398,7 +400,7 @@ false
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.clientInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.clientInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/client\.nix, via option nixcraft\.client\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/client.nix, via option nixcraft.client.instance.module)
 
 
 
@@ -422,7 +424,7 @@ null
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.clientInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.clientInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/client\.nix, via option nixcraft\.client\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/client.nix, via option nixcraft.client.instance.module)
 
 
 
@@ -446,7 +448,7 @@ null
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.clientInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.clientInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/client\.nix, via option nixcraft\.client\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/client.nix, via option nixcraft.client.instance.module)
 
 
 
@@ -470,7 +472,7 @@ null
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.clientInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.clientInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/client\.nix, via option nixcraft\.client\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/client.nix, via option nixcraft.client.instance.module)
 
 
 
@@ -494,7 +496,7 @@ null
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.clientInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.clientInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/client\.nix, via option nixcraft\.client\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/client.nix, via option nixcraft.client.instance.module)
 
 
 
@@ -518,7 +520,7 @@ null
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.clientInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.clientInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/client\.nix, via option nixcraft\.client\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/client.nix, via option nixcraft.client.instance.module)
 
 
 
@@ -534,7 +536,7 @@ This option has no description\.
 non-empty string
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.clientInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.clientInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/client\.nix, via option nixcraft\.client\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/client.nix, via option nixcraft.client.instance.module)
 
 
 
@@ -558,7 +560,7 @@ null
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.clientInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.clientInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/client\.nix, via option nixcraft\.client\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/client.nix, via option nixcraft.client.instance.module)
 
 
 
@@ -582,7 +584,7 @@ absolute path
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -606,7 +608,7 @@ null
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.clientInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.clientInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/client\.nix, via option nixcraft\.client\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/client.nix, via option nixcraft.client.instance.module)
 
 
 
@@ -630,7 +632,7 @@ string
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.clientInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.clientInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/client\.nix, via option nixcraft\.client\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/client.nix, via option nixcraft.client.instance.module)
 
 
 
@@ -654,7 +656,7 @@ false
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.clientInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.clientInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/client\.nix, via option nixcraft\.client\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/client.nix, via option nixcraft.client.instance.module)
 
 
 
@@ -678,7 +680,7 @@ null
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.clientInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.clientInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/client\.nix, via option nixcraft\.client\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/client.nix, via option nixcraft.client.instance.module)
 
 
 
@@ -702,7 +704,7 @@ null
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.clientInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.clientInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/client\.nix, via option nixcraft\.client\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/client.nix, via option nixcraft.client.instance.module)
 
 
 
@@ -726,7 +728,7 @@ strings concatenated with “\\n”
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -742,7 +744,7 @@ This option has no description\.
 submodule
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -774,7 +776,7 @@ true
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -798,7 +800,7 @@ package *(read only)*
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -814,7 +816,7 @@ This option has no description\.
 non-empty string
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -838,7 +840,7 @@ submodule
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/bwrap\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 1-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/bwrap.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 1-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/bwrap\.nix, via option nixcraft\.instance\.extensions\."\[definition 9-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/bwrap.nix, via option nixcraft.instance.extensions."[definition 9-entry 1]")
 
 
 
@@ -870,7 +872,7 @@ true
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/bwrap\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 1-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/bwrap.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 1-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/bwrap\.nix, via option nixcraft\.instance\.extensions\."\[definition 9-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/bwrap.nix, via option nixcraft.instance.extensions."[definition 9-entry 1]")
 
 
 
@@ -894,7 +896,7 @@ package
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/bwrap\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 1-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/bwrap.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 1-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/bwrap\.nix, via option nixcraft\.instance\.extensions\."\[definition 9-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/bwrap.nix, via option nixcraft.instance.extensions."[definition 9-entry 1]")
 
 
 
@@ -918,7 +920,7 @@ list of non-empty string
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/bwrap\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 1-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/bwrap.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 1-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/bwrap\.nix, via option nixcraft\.instance\.extensions\."\[definition 9-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/bwrap.nix, via option nixcraft.instance.extensions."[definition 9-entry 1]")
 
 
 
@@ -942,7 +944,7 @@ true
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/bwrap\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 1-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/bwrap.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 1-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/bwrap\.nix, via option nixcraft\.instance\.extensions\."\[definition 9-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/bwrap.nix, via option nixcraft.instance.extensions."[definition 9-entry 1]")
 
 
 
@@ -968,7 +970,7 @@ submodule
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.clientInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.clientInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/client\.nix, via option nixcraft\.client\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/client.nix, via option nixcraft.client.instance.module)
 
 
 
@@ -1000,7 +1002,7 @@ true
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.clientInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.clientInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/client\.nix, via option nixcraft\.client\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/client.nix, via option nixcraft.client.instance.module)
 
 
 
@@ -1024,7 +1026,7 @@ attribute set
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.clientInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.clientInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/client\.nix, via option nixcraft\.client\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/client.nix, via option nixcraft.client.instance.module)
 
 
 
@@ -1048,7 +1050,7 @@ non-empty string
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.clientInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.clientInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/client\.nix, via option nixcraft\.client\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/client.nix, via option nixcraft.client.instance.module)
 
 
 
@@ -1082,7 +1084,7 @@ attribute set of (null or (list of (signed integer or string or absolute path)) 
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -1106,7 +1108,7 @@ null or absolute path
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.clientInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.clientInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/client\.nix, via option nixcraft\.client\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/client.nix, via option nixcraft.client.instance.module)
 
 
 
@@ -1130,7 +1132,7 @@ list of (string or absolute path)
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.clientInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.clientInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/client\.nix, via option nixcraft\.client\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/client.nix, via option nixcraft.client.instance.module)
 
 
 
@@ -1154,7 +1156,7 @@ list of non-empty string
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -1186,7 +1188,7 @@ true
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/fabric\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 2-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/fabric.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 2-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/fabric\.nix, via option nixcraft\.instance\.extensions\."\[definition 8-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/fabric.nix, via option nixcraft.instance.extensions."[definition 8-entry 1]")
 
 
 
@@ -1202,7 +1204,7 @@ This option has no description\.
 attribute set of (submodule) *(read only)*
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/fabric\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 2-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/fabric.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 2-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/fabric\.nix, via option nixcraft\.instance\.extensions\."\[definition 8-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/fabric.nix, via option nixcraft.instance.extensions."[definition 8-entry 1]")
 
 
 
@@ -1234,7 +1236,7 @@ true
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/fabric\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 2-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/fabric.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 2-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/fabric\.nix, via option nixcraft\.instance\.extensions\."\[definition 8-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/fabric.nix, via option nixcraft.instance.extensions."[definition 8-entry 1]")
 
 
 
@@ -1250,7 +1252,7 @@ This option has no description\.
 absolute path
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/fabric\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 2-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/fabric.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 2-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/fabric\.nix, via option nixcraft\.instance\.extensions\."\[definition 8-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/fabric.nix, via option nixcraft.instance.extensions."[definition 8-entry 1]")
 
 
 
@@ -1274,7 +1276,7 @@ false
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/fabric\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 2-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/fabric.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 2-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/fabric\.nix, via option nixcraft\.instance\.extensions\."\[definition 8-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/fabric.nix, via option nixcraft.instance.extensions."[definition 8-entry 1]")
 
 
 
@@ -1298,7 +1300,7 @@ null
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/fabric\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 2-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/fabric.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 2-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/fabric\.nix, via option nixcraft\.instance\.extensions\."\[definition 8-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/fabric.nix, via option nixcraft.instance.extensions."[definition 8-entry 1]")
 
 
 
@@ -1322,7 +1324,7 @@ non-empty string
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/fabric\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 2-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/fabric.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 2-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/fabric\.nix, via option nixcraft\.instance\.extensions\."\[definition 8-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/fabric.nix, via option nixcraft.instance.extensions."[definition 8-entry 1]")
 
 
 
@@ -1346,7 +1348,7 @@ attribute set *(read only)*
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/fabric\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 2-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/fabric.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 2-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/fabric\.nix, via option nixcraft\.instance\.extensions\."\[definition 8-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/fabric.nix, via option nixcraft.instance.extensions."[definition 8-entry 1]")
 
 
 
@@ -1362,7 +1364,7 @@ Minecraft version, or one of: latest-release, latest-snapshot
 one of “latest-release”, “latest-snapshot” or (Minecraft version)
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/fabric\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 2-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/fabric.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 2-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/fabric\.nix, via option nixcraft\.instance\.extensions\."\[definition 8-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/fabric.nix, via option nixcraft.instance.extensions."[definition 8-entry 1]")
 
 
 
@@ -1386,7 +1388,7 @@ value “latest” (singular enum) or (Fabric loader version)
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/fabric\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 2-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/fabric.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 2-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/fabric\.nix, via option nixcraft\.instance\.extensions\."\[definition 8-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/fabric.nix, via option nixcraft.instance.extensions."[definition 8-entry 1]")
 
 
 
@@ -1410,7 +1412,7 @@ attribute set of (submodule)
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/file\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/file.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 3-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/file\.nix, via option nixcraft\.instance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/file.nix, via option nixcraft.instance.extensions."[definition 7-entry 1]")
 
 
 
@@ -1442,7 +1444,7 @@ true
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/file\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/file.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 3-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/file\.nix, via option nixcraft\.instance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/file.nix, via option nixcraft.instance.extensions."[definition 7-entry 1]")
 
 
 
@@ -1466,7 +1468,7 @@ unspecified value *(read only)*
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/file\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/file.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 3-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/file\.nix, via option nixcraft\.instance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/file.nix, via option nixcraft.instance.extensions."[definition 7-entry 1]")
 
 
 
@@ -1490,7 +1492,7 @@ attribute set
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/file\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/file.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 3-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/file\.nix, via option nixcraft\.instance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/file.nix, via option nixcraft.instance.extensions."[definition 7-entry 1]")
 
 
 
@@ -1514,7 +1516,7 @@ unspecified value *(read only)*
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/file\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/file.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 3-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/file\.nix, via option nixcraft\.instance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/file.nix, via option nixcraft.instance.extensions."[definition 7-entry 1]")
 
 
 
@@ -1530,7 +1532,7 @@ This option has no description\.
 absolute path *(read only)*
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/file\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/file.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 3-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/file\.nix, via option nixcraft\.instance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/file.nix, via option nixcraft.instance.extensions."[definition 7-entry 1]")
 
 
 
@@ -1554,7 +1556,7 @@ false
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/file\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/file.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 3-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/file\.nix, via option nixcraft\.instance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/file.nix, via option nixcraft.instance.extensions."[definition 7-entry 1]")
 
 
 
@@ -1583,7 +1585,7 @@ one of “copy”, “copy-init”, “symlink”, “world”, “merge”
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/file\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/file.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 3-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/file\.nix, via option nixcraft\.instance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/file.nix, via option nixcraft.instance.extensions."[definition 7-entry 1]")
 
 
 
@@ -1607,7 +1609,7 @@ null
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/file\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/file.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 3-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/file\.nix, via option nixcraft\.instance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/file.nix, via option nixcraft.instance.extensions."[definition 7-entry 1]")
 
 
 
@@ -1631,7 +1633,7 @@ relative path *(read only)*
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/file\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/file.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 3-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/file\.nix, via option nixcraft\.instance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/file.nix, via option nixcraft.instance.extensions."[definition 7-entry 1]")
 
 
 
@@ -1655,7 +1657,7 @@ null
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/file\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/file.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 3-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/file\.nix, via option nixcraft\.instance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/file.nix, via option nixcraft.instance.extensions."[definition 7-entry 1]")
 
 
 
@@ -1681,7 +1683,7 @@ null
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/file\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/file.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 3-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/file\.nix, via option nixcraft\.instance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/file.nix, via option nixcraft.instance.extensions."[definition 7-entry 1]")
 
 
 
@@ -1697,7 +1699,7 @@ A value that will be transformed to the desired format when \.type is set
 (list of anything) or attribute set of anything or anything
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/file\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/file.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 3-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/file\.nix, via option nixcraft\.instance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/file.nix, via option nixcraft.instance.extensions."[definition 7-entry 1]")
 
 
 
@@ -1713,7 +1715,7 @@ This option has no description\.
 strings concatenated with “\\n” *(read only)*
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -1737,7 +1739,7 @@ non-empty string *(read only)*
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.clientInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.clientInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/client\.nix, via option nixcraft\.client\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/client.nix, via option nixcraft.client.instance.module)
 
 
 
@@ -1753,7 +1755,7 @@ This option has no description\.
 strings concatenated with “\\n” *(read only)*
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/file\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/file.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 3-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/file\.nix, via option nixcraft\.instance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/file.nix, via option nixcraft.instance.extensions."[definition 7-entry 1]")
 
 
 
@@ -1769,7 +1771,7 @@ This option has no description\.
 strings concatenated with “\\n” *(read only)*
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -1785,7 +1787,7 @@ This option has no description\.
 strings concatenated with “\\n” *(read only)*
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -1801,7 +1803,7 @@ This option has no description\.
 attribute set of (submodule) *(read only)*
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -1833,7 +1835,7 @@ true
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -1849,7 +1851,7 @@ This option has no description\.
 absolute path
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -1873,7 +1875,7 @@ false
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -1897,7 +1899,7 @@ null
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -1913,7 +1915,7 @@ This option has no description\.
 strings concatenated with “\\n” *(read only)*
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -1945,7 +1947,7 @@ true
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 4-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 4-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge\.nix, via option nixcraft\.instance\.extensions\."\[definition 6-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge.nix, via option nixcraft.instance.extensions."[definition 6-entry 1]")
 
 
 
@@ -1969,7 +1971,7 @@ list of string *(read only)*
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 4-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 4-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge\.nix, via option nixcraft\.instance\.extensions\."\[definition 6-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge.nix, via option nixcraft.instance.extensions."[definition 6-entry 1]")
 
 
 
@@ -1985,7 +1987,7 @@ This option has no description\.
 attribute set of (submodule) *(read only)*
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 4-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 4-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge\.nix, via option nixcraft\.instance\.extensions\."\[definition 6-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge.nix, via option nixcraft.instance.extensions."[definition 6-entry 1]")
 
 
 
@@ -2017,7 +2019,7 @@ true
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 4-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 4-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge\.nix, via option nixcraft\.instance\.extensions\."\[definition 6-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge.nix, via option nixcraft.instance.extensions."[definition 6-entry 1]")
 
 
 
@@ -2033,7 +2035,7 @@ This option has no description\.
 absolute path
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 4-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 4-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge\.nix, via option nixcraft\.instance\.extensions\."\[definition 6-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge.nix, via option nixcraft.instance.extensions."[definition 6-entry 1]")
 
 
 
@@ -2057,7 +2059,7 @@ false
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 4-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 4-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge\.nix, via option nixcraft\.instance\.extensions\."\[definition 6-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge.nix, via option nixcraft.instance.extensions."[definition 6-entry 1]")
 
 
 
@@ -2081,7 +2083,7 @@ null
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 4-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 4-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge\.nix, via option nixcraft\.instance\.extensions\."\[definition 6-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge.nix, via option nixcraft.instance.extensions."[definition 6-entry 1]")
 
 
 
@@ -2097,7 +2099,7 @@ This option has no description\.
 attribute set of (submodule) *(read only)*
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 4-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 4-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge\.nix, via option nixcraft\.instance\.extensions\."\[definition 6-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge.nix, via option nixcraft.instance.extensions."[definition 6-entry 1]")
 
 
 
@@ -2129,7 +2131,7 @@ true
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 4-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 4-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge\.nix, via option nixcraft\.instance\.extensions\."\[definition 6-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge.nix, via option nixcraft.instance.extensions."[definition 6-entry 1]")
 
 
 
@@ -2145,7 +2147,7 @@ This option has no description\.
 absolute path
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 4-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 4-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge\.nix, via option nixcraft\.instance\.extensions\."\[definition 6-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge.nix, via option nixcraft.instance.extensions."[definition 6-entry 1]")
 
 
 
@@ -2169,7 +2171,7 @@ false
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 4-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 4-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge\.nix, via option nixcraft\.instance\.extensions\."\[definition 6-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge.nix, via option nixcraft.instance.extensions."[definition 6-entry 1]")
 
 
 
@@ -2193,7 +2195,7 @@ null
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 4-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 4-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge\.nix, via option nixcraft\.instance\.extensions\."\[definition 6-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge.nix, via option nixcraft.instance.extensions."[definition 6-entry 1]")
 
 
 
@@ -2217,7 +2219,7 @@ null
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 4-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 4-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge\.nix, via option nixcraft\.instance\.extensions\."\[definition 6-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge.nix, via option nixcraft.instance.extensions."[definition 6-entry 1]")
 
 
 
@@ -2241,7 +2243,7 @@ boolean *(read only)*
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 4-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 4-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge\.nix, via option nixcraft\.instance\.extensions\."\[definition 6-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge.nix, via option nixcraft.instance.extensions."[definition 6-entry 1]")
 
 
 
@@ -2265,7 +2267,7 @@ config.meta.sources.loaders.${config.version}
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 4-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 4-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge\.nix, via option nixcraft\.instance\.extensions\."\[definition 6-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge.nix, via option nixcraft.instance.extensions."[definition 6-entry 1]")
 
 
 
@@ -2292,7 +2294,7 @@ else "io.github.zekerzhayard.forgewrapper.installer.Main"
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 4-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 4-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge\.nix, via option nixcraft\.instance\.extensions\."\[definition 6-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge.nix, via option nixcraft.instance.extensions."[definition 6-entry 1]")
 
 
 
@@ -2316,7 +2318,7 @@ config.meta.loaders.installerLibraries or {}
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 4-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 4-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge\.nix, via option nixcraft\.instance\.extensions\."\[definition 6-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge.nix, via option nixcraft.instance.extensions."[definition 6-entry 1]")
 
 
 
@@ -2340,7 +2342,7 @@ config.meta.loaders.libraries
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 4-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 4-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge\.nix, via option nixcraft\.instance\.extensions\."\[definition 6-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge.nix, via option nixcraft.instance.extensions."[definition 6-entry 1]")
 
 
 
@@ -2356,7 +2358,7 @@ Path (relative to the instance dir) that exists once the server is installed\.
 string *(read only)*
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 4-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 4-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge\.nix, via option nixcraft\.instance\.extensions\."\[definition 6-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge.nix, via option nixcraft.instance.extensions."[definition 6-entry 1]")
 
 
 
@@ -2380,7 +2382,7 @@ list of string *(read only)*
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 4-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 4-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge\.nix, via option nixcraft\.instance\.extensions\."\[definition 6-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge.nix, via option nixcraft.instance.extensions."[definition 6-entry 1]")
 
 
 
@@ -2402,7 +2404,7 @@ attribute set *(read only)*
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 4-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 4-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge\.nix, via option nixcraft\.instance\.extensions\."\[definition 6-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge.nix, via option nixcraft.instance.extensions."[definition 6-entry 1]")
 
 
 
@@ -2418,7 +2420,7 @@ Minecraft version, or one of: latest-release, latest-snapshot
 one of “latest-release”, “latest-snapshot” or (Minecraft version)
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 4-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 4-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge\.nix, via option nixcraft\.instance\.extensions\."\[definition 6-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge.nix, via option nixcraft.instance.extensions."[definition 6-entry 1]")
 
 
 
@@ -2434,7 +2436,7 @@ Forge loader version, or ‘latest’
 value “latest” (singular enum) or (Forge loader version)
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 4-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 4-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge\.nix, via option nixcraft\.instance\.extensions\."\[definition 6-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge.nix, via option nixcraft.instance.extensions."[definition 6-entry 1]")
 
 
 
@@ -2458,7 +2460,7 @@ submodule
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/java\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 5-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/java.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 5-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/java\.nix, via option nixcraft\.instance\.extensions\."\[definition 5-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/java.nix, via option nixcraft.instance.extensions."[definition 5-entry 1]")
 
 
 
@@ -2474,7 +2476,7 @@ Java runtime package to use\.
 package
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/java\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 5-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/java.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 5-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/java\.nix, via option nixcraft\.instance\.extensions\."\[definition 5-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/java.nix, via option nixcraft.instance.extensions."[definition 5-entry 1]")
 
 
 
@@ -2498,7 +2500,7 @@ attribute set of (string or absolute path or package or signed integer or boolea
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/java\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 5-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/java.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 5-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/java\.nix, via option nixcraft\.instance\.extensions\."\[definition 5-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/java.nix, via option nixcraft.instance.extensions."[definition 5-entry 1]")
 
 
 
@@ -2522,7 +2524,7 @@ list of absolute path
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/java\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 5-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/java.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 5-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/java\.nix, via option nixcraft\.instance\.extensions\."\[definition 5-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/java.nix, via option nixcraft.instance.extensions."[definition 5-entry 1]")
 
 
 
@@ -2546,7 +2548,7 @@ list of non-empty string
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/java\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 5-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/java.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 5-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/java\.nix, via option nixcraft\.instance\.extensions\."\[definition 5-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/java.nix, via option nixcraft.instance.extensions."[definition 5-entry 1]")
 
 
 
@@ -2570,7 +2572,7 @@ string *(read only)*
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/java\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 5-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/java.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 5-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/java\.nix, via option nixcraft\.instance\.extensions\."\[definition 5-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/java.nix, via option nixcraft.instance.extensions."[definition 5-entry 1]")
 
 
 
@@ -2594,7 +2596,7 @@ list of string *(read only)*
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/java\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 5-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/java.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 5-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/java\.nix, via option nixcraft\.instance\.extensions\."\[definition 5-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/java.nix, via option nixcraft.instance.extensions."[definition 5-entry 1]")
 
 
 
@@ -2618,7 +2620,7 @@ null
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/java\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 5-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/java.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 5-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/java\.nix, via option nixcraft\.instance\.extensions\."\[definition 5-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/java.nix, via option nixcraft.instance.extensions."[definition 5-entry 1]")
 
 
 
@@ -2642,7 +2644,7 @@ null
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/java\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 5-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/java.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 5-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/java\.nix, via option nixcraft\.instance\.extensions\."\[definition 5-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/java.nix, via option nixcraft.instance.extensions."[definition 5-entry 1]")
 
 
 
@@ -2666,7 +2668,7 @@ null
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/java\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 5-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/java.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 5-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/java\.nix, via option nixcraft\.instance\.extensions\."\[definition 5-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/java.nix, via option nixcraft.instance.extensions."[definition 5-entry 1]")
 
 
 
@@ -2690,7 +2692,7 @@ null
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/java\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 5-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/java.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 5-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/java\.nix, via option nixcraft\.instance\.extensions\."\[definition 5-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/java.nix, via option nixcraft.instance.extensions."[definition 5-entry 1]")
 
 
 
@@ -2714,7 +2716,7 @@ null
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/java\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 5-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/java.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 5-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/java\.nix, via option nixcraft\.instance\.extensions\."\[definition 5-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/java.nix, via option nixcraft.instance.extensions."[definition 5-entry 1]")
 
 
 
@@ -2746,7 +2748,7 @@ true
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -2770,7 +2772,7 @@ attribute set of (submodule)
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -2802,7 +2804,7 @@ true
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -2826,7 +2828,7 @@ list of (string or absolute path or package)
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -2860,7 +2862,7 @@ attribute set of (null or (list of (signed integer or string or absolute path)) 
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -2884,7 +2886,7 @@ string *(read only)*
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -2908,7 +2910,7 @@ signed integer
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -2932,7 +2934,7 @@ null or string
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -2956,7 +2958,7 @@ attribute set of (submodule)
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -2988,7 +2990,7 @@ true
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -3004,7 +3006,7 @@ This option has no description\.
 absolute path
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -3028,7 +3030,7 @@ false
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -3052,7 +3054,7 @@ null
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -3076,7 +3078,7 @@ null
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.clientInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.clientInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/client\.nix, via option nixcraft\.client\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/client.nix, via option nixcraft.client.instance.module)
 
 
 
@@ -3092,7 +3094,7 @@ This option has no description\.
 absolute path
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -3124,7 +3126,31 @@ true
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/mcsr\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.clientInstance\.extensions\."\[definition 1-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/mcsr.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.clientInstance.extensions."[definition 1-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/mcsr\.nix, via option nixcraft\.client\.instance\.extensions\."\[definition 2-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/mcsr.nix, via option nixcraft.client.instance.extensions."[definition 2-entry 1]")
+
+
+
+## client\.instances\.\<name>\.mcsr\.glfwVersion
+
+
+
+Approved GLFW version for MCSR\.
+
+
+
+*Type:*
+one of “3\.4”, “3\.5\.1”
+
+
+
+*Default:*
+
+```nix
+"3.4"
+```
+
+*Declared by:*
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/mcsr\.nix, via option nixcraft\.client\.instance\.extensions\."\[definition 2-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/mcsr.nix, via option nixcraft.client.instance.extensions."[definition 2-entry 1]")
 
 
 
@@ -3148,7 +3174,7 @@ attribute set *(read only)*
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -3172,7 +3198,7 @@ list of (absolute path or package)
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -3203,7 +3229,7 @@ submodule
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/mrpack\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 6-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/mrpack.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 6-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/mrpack\.nix, via option nixcraft\.instance\.extensions\."\[definition 4-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/mrpack.nix, via option nixcraft.instance.extensions."[definition 4-entry 1]")
 
 
 
@@ -3235,7 +3261,7 @@ true
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/mrpack\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 6-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/mrpack.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 6-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/mrpack\.nix, via option nixcraft\.instance\.extensions\."\[definition 4-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/mrpack.nix, via option nixcraft.instance.extensions."[definition 4-entry 1]")
 
 
 
@@ -3267,7 +3293,7 @@ true
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/mrpack\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 6-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/mrpack.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 6-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/mrpack\.nix, via option nixcraft\.instance\.extensions\."\[definition 4-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/mrpack.nix, via option nixcraft.instance.extensions."[definition 4-entry 1]")
 
 
 
@@ -3291,7 +3317,7 @@ attribute set
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/mrpack\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 6-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/mrpack.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 6-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/mrpack\.nix, via option nixcraft\.instance\.extensions\."\[definition 4-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/mrpack.nix, via option nixcraft.instance.extensions."[definition 4-entry 1]")
 
 
 
@@ -3315,7 +3341,7 @@ null
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/mrpack\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 6-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/mrpack.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 6-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/mrpack\.nix, via option nixcraft\.instance\.extensions\."\[definition 4-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/mrpack.nix, via option nixcraft.instance.extensions."[definition 4-entry 1]")
 
 
 
@@ -3331,7 +3357,7 @@ This option has no description\.
 package
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/mrpack\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 6-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/mrpack.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 6-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/mrpack\.nix, via option nixcraft\.instance\.extensions\."\[definition 4-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/mrpack.nix, via option nixcraft.instance.extensions."[definition 4-entry 1]")
 
 
 
@@ -3355,7 +3381,7 @@ null
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/mrpack\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 6-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/mrpack.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 6-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/mrpack\.nix, via option nixcraft\.instance\.extensions\."\[definition 4-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/mrpack.nix, via option nixcraft.instance.extensions."[definition 4-entry 1]")
 
 
 
@@ -3371,7 +3397,7 @@ Minecraft version, or one of: latest-release, latest-snapshot
 one of “latest-release”, “latest-snapshot” or (Minecraft version)
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/mrpack\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 6-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/mrpack.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 6-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/mrpack\.nix, via option nixcraft\.instance\.extensions\."\[definition 4-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/mrpack.nix, via option nixcraft.instance.extensions."[definition 4-entry 1]")
 
 
 
@@ -3395,7 +3421,7 @@ null
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/mrpack\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 6-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/mrpack.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 6-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/mrpack\.nix, via option nixcraft\.instance\.extensions\."\[definition 4-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/mrpack.nix, via option nixcraft.instance.extensions."[definition 4-entry 1]")
 
 
 
@@ -3427,7 +3453,7 @@ true
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/mrpack\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 6-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/mrpack.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 6-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/mrpack\.nix, via option nixcraft\.instance\.extensions\."\[definition 4-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/mrpack.nix, via option nixcraft.instance.extensions."[definition 4-entry 1]")
 
 
 
@@ -3451,7 +3477,7 @@ null
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/mrpack\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 6-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/mrpack.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 6-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/mrpack\.nix, via option nixcraft\.instance\.extensions\."\[definition 4-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/mrpack.nix, via option nixcraft.instance.extensions."[definition 4-entry 1]")
 
 
 
@@ -3485,7 +3511,7 @@ true
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -3517,7 +3543,7 @@ true
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 7-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge\.nix, via option nixcraft\.instance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge.nix, via option nixcraft.instance.extensions."[definition 3-entry 1]")
 
 
 
@@ -3541,7 +3567,7 @@ list of string *(read only)*
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 7-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge\.nix, via option nixcraft\.instance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge.nix, via option nixcraft.instance.extensions."[definition 3-entry 1]")
 
 
 
@@ -3557,7 +3583,7 @@ This option has no description\.
 attribute set of (submodule) *(read only)*
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 7-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge\.nix, via option nixcraft\.instance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge.nix, via option nixcraft.instance.extensions."[definition 3-entry 1]")
 
 
 
@@ -3589,7 +3615,7 @@ true
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 7-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge\.nix, via option nixcraft\.instance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge.nix, via option nixcraft.instance.extensions."[definition 3-entry 1]")
 
 
 
@@ -3605,7 +3631,7 @@ This option has no description\.
 absolute path
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 7-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge\.nix, via option nixcraft\.instance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge.nix, via option nixcraft.instance.extensions."[definition 3-entry 1]")
 
 
 
@@ -3629,7 +3655,7 @@ false
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 7-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge\.nix, via option nixcraft\.instance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge.nix, via option nixcraft.instance.extensions."[definition 3-entry 1]")
 
 
 
@@ -3653,7 +3679,7 @@ null
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 7-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge\.nix, via option nixcraft\.instance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge.nix, via option nixcraft.instance.extensions."[definition 3-entry 1]")
 
 
 
@@ -3669,7 +3695,7 @@ This option has no description\.
 attribute set of (submodule) *(read only)*
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 7-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge\.nix, via option nixcraft\.instance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge.nix, via option nixcraft.instance.extensions."[definition 3-entry 1]")
 
 
 
@@ -3701,7 +3727,7 @@ true
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 7-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge\.nix, via option nixcraft\.instance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge.nix, via option nixcraft.instance.extensions."[definition 3-entry 1]")
 
 
 
@@ -3717,7 +3743,7 @@ This option has no description\.
 absolute path
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 7-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge\.nix, via option nixcraft\.instance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge.nix, via option nixcraft.instance.extensions."[definition 3-entry 1]")
 
 
 
@@ -3741,7 +3767,7 @@ false
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 7-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge\.nix, via option nixcraft\.instance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge.nix, via option nixcraft.instance.extensions."[definition 3-entry 1]")
 
 
 
@@ -3765,7 +3791,7 @@ null
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 7-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge\.nix, via option nixcraft\.instance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge.nix, via option nixcraft.instance.extensions."[definition 3-entry 1]")
 
 
 
@@ -3789,7 +3815,7 @@ null
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 7-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge\.nix, via option nixcraft\.instance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge.nix, via option nixcraft.instance.extensions."[definition 3-entry 1]")
 
 
 
@@ -3813,7 +3839,7 @@ boolean *(read only)*
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 7-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge\.nix, via option nixcraft\.instance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge.nix, via option nixcraft.instance.extensions."[definition 3-entry 1]")
 
 
 
@@ -3837,7 +3863,7 @@ config.meta.sources.loaders.${config.version}
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 7-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge\.nix, via option nixcraft\.instance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge.nix, via option nixcraft.instance.extensions."[definition 3-entry 1]")
 
 
 
@@ -3864,7 +3890,7 @@ else "io.github.zekerzhayard.forgewrapper.installer.Main"
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 7-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge\.nix, via option nixcraft\.instance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge.nix, via option nixcraft.instance.extensions."[definition 3-entry 1]")
 
 
 
@@ -3888,7 +3914,7 @@ config.meta.loaders.installerLibraries or {}
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 7-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge\.nix, via option nixcraft\.instance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge.nix, via option nixcraft.instance.extensions."[definition 3-entry 1]")
 
 
 
@@ -3912,7 +3938,7 @@ config.meta.loaders.libraries
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 7-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge\.nix, via option nixcraft\.instance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge.nix, via option nixcraft.instance.extensions."[definition 3-entry 1]")
 
 
 
@@ -3928,7 +3954,7 @@ Path (relative to the instance dir) that exists once the server is installed\.
 string *(read only)*
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 7-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge\.nix, via option nixcraft\.instance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge.nix, via option nixcraft.instance.extensions."[definition 3-entry 1]")
 
 
 
@@ -3952,7 +3978,7 @@ list of string *(read only)*
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 7-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge\.nix, via option nixcraft\.instance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge.nix, via option nixcraft.instance.extensions."[definition 3-entry 1]")
 
 
 
@@ -3976,7 +4002,7 @@ attribute set *(read only)*
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 7-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge\.nix, via option nixcraft\.instance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge.nix, via option nixcraft.instance.extensions."[definition 3-entry 1]")
 
 
 
@@ -3992,7 +4018,7 @@ Minecraft version, or one of: latest-release, latest-snapshot
 one of “latest-release”, “latest-snapshot” or (Minecraft version)
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 7-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge\.nix, via option nixcraft\.instance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge.nix, via option nixcraft.instance.extensions."[definition 3-entry 1]")
 
 
 
@@ -4008,7 +4034,7 @@ NeoForge loader version, or ‘latest’
 value “latest” (singular enum) or (NeoForge loader version)
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 7-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge\.nix, via option nixcraft\.instance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge.nix, via option nixcraft.instance.extensions."[definition 3-entry 1]")
 
 
 
@@ -4032,7 +4058,7 @@ null
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.clientInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.clientInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/client\.nix, via option nixcraft\.client\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/client.nix, via option nixcraft.client.instance.module)
 
 
 
@@ -4064,7 +4090,7 @@ true
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/file\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/file.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 3-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/file\.nix, via option nixcraft\.instance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/file.nix, via option nixcraft.instance.extensions."[definition 7-entry 1]")
 
 
 
@@ -4088,7 +4114,7 @@ strings concatenated with “\\n”
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -4120,7 +4146,7 @@ true
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/quilt\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 8-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/quilt.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 8-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/quilt\.nix, via option nixcraft\.instance\.extensions\."\[definition 2-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/quilt.nix, via option nixcraft.instance.extensions."[definition 2-entry 1]")
 
 
 
@@ -4136,7 +4162,7 @@ This option has no description\.
 attribute set of (submodule) *(read only)*
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/quilt\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 8-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/quilt.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 8-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/quilt\.nix, via option nixcraft\.instance\.extensions\."\[definition 2-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/quilt.nix, via option nixcraft.instance.extensions."[definition 2-entry 1]")
 
 
 
@@ -4168,7 +4194,7 @@ true
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/quilt\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 8-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/quilt.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 8-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/quilt\.nix, via option nixcraft\.instance\.extensions\."\[definition 2-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/quilt.nix, via option nixcraft.instance.extensions."[definition 2-entry 1]")
 
 
 
@@ -4184,7 +4210,7 @@ This option has no description\.
 absolute path
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/quilt\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 8-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/quilt.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 8-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/quilt\.nix, via option nixcraft\.instance\.extensions\."\[definition 2-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/quilt.nix, via option nixcraft.instance.extensions."[definition 2-entry 1]")
 
 
 
@@ -4208,7 +4234,7 @@ false
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/quilt\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 8-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/quilt.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 8-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/quilt\.nix, via option nixcraft\.instance\.extensions\."\[definition 2-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/quilt.nix, via option nixcraft.instance.extensions."[definition 2-entry 1]")
 
 
 
@@ -4232,7 +4258,7 @@ null
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/quilt\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 8-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/quilt.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 8-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/quilt\.nix, via option nixcraft\.instance\.extensions\."\[definition 2-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/quilt.nix, via option nixcraft.instance.extensions."[definition 2-entry 1]")
 
 
 
@@ -4256,7 +4282,7 @@ non-empty string
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/quilt\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 8-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/quilt.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 8-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/quilt\.nix, via option nixcraft\.instance\.extensions\."\[definition 2-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/quilt.nix, via option nixcraft.instance.extensions."[definition 2-entry 1]")
 
 
 
@@ -4280,7 +4306,7 @@ attribute set *(read only)*
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/quilt\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 8-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/quilt.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 8-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/quilt\.nix, via option nixcraft\.instance\.extensions\."\[definition 2-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/quilt.nix, via option nixcraft.instance.extensions."[definition 2-entry 1]")
 
 
 
@@ -4296,7 +4322,7 @@ Minecraft version, or one of: latest-release, latest-snapshot
 one of “latest-release”, “latest-snapshot” or (Minecraft version)
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/quilt\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 8-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/quilt.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 8-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/quilt\.nix, via option nixcraft\.instance\.extensions\."\[definition 2-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/quilt.nix, via option nixcraft.instance.extensions."[definition 2-entry 1]")
 
 
 
@@ -4320,7 +4346,7 @@ value “latest” (singular enum) or (Quilt loader version)
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/quilt\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 8-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/quilt.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 8-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/quilt\.nix, via option nixcraft\.instance\.extensions\."\[definition 2-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/quilt.nix, via option nixcraft.instance.extensions."[definition 2-entry 1]")
 
 
 
@@ -4352,7 +4378,7 @@ true
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -4376,7 +4402,7 @@ signed integer
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -4404,7 +4430,7 @@ list of absolute path
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -4428,7 +4454,7 @@ absolute path
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -4452,7 +4478,7 @@ list of absolute path
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -4476,7 +4502,7 @@ list of absolute path
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -4503,7 +4529,7 @@ attribute set of absolute path
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.clientInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.clientInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/client\.nix, via option nixcraft\.client\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/client.nix, via option nixcraft.client.instance.module)
 
 
 
@@ -4527,7 +4553,7 @@ null or absolute path
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.clientInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.clientInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/client\.nix, via option nixcraft\.client\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/client.nix, via option nixcraft.client.instance.module)
 
 
 
@@ -4559,7 +4585,7 @@ true
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.clientInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.clientInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/client\.nix, via option nixcraft\.client\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/client.nix, via option nixcraft.client.instance.module)
 
 
 
@@ -4583,7 +4609,7 @@ one of “latest-release”, “latest-snapshot” or (Minecraft version)
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -4599,7 +4625,7 @@ This option has no description\.
 submodule
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/waywall\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.clientInstance\.extensions\."\[definition 2-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/waywall.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.clientInstance.extensions."[definition 2-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/waywall\.nix, via option nixcraft\.client\.instance\.extensions\."\[definition 1-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/waywall.nix, via option nixcraft.client.instance.extensions."[definition 1-entry 1]")
 
 
 
@@ -4631,7 +4657,7 @@ true
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/waywall\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.clientInstance\.extensions\."\[definition 2-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/waywall.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.clientInstance.extensions."[definition 2-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/waywall\.nix, via option nixcraft\.client\.instance\.extensions\."\[definition 1-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/waywall.nix, via option nixcraft.client.instance.extensions."[definition 1-entry 1]")
 
 
 
@@ -4647,7 +4673,7 @@ This option has no description\.
 package
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/waywall\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.clientInstance\.extensions\."\[definition 2-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/waywall.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.clientInstance.extensions."[definition 2-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/waywall\.nix, via option nixcraft\.client\.instance\.extensions\."\[definition 1-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/waywall.nix, via option nixcraft.client.instance.extensions."[definition 1-entry 1]")
 
 
 
@@ -4684,7 +4710,7 @@ null
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/waywall\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.clientInstance\.extensions\."\[definition 2-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/waywall.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.clientInstance.extensions."[definition 2-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/waywall\.nix, via option nixcraft\.client\.instance\.extensions\."\[definition 1-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/waywall.nix, via option nixcraft.client.instance.extensions."[definition 1-entry 1]")
 
 
 
@@ -4708,7 +4734,7 @@ null
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/waywall\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.clientInstance\.extensions\."\[definition 2-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/waywall.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.clientInstance.extensions."[definition 2-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/waywall\.nix, via option nixcraft\.client\.instance\.extensions\."\[definition 1-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/waywall.nix, via option nixcraft.client.instance.extensions."[definition 1-entry 1]")
 
 
 
@@ -4732,7 +4758,7 @@ list of non-empty string
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/waywall\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.clientInstance\.extensions\."\[definition 2-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/waywall.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.clientInstance.extensions."[definition 2-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/waywall\.nix, via option nixcraft\.client\.instance\.extensions\."\[definition 1-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/waywall.nix, via option nixcraft.client.instance.extensions."[definition 1-entry 1]")
 
 
 
@@ -4756,7 +4782,7 @@ true
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/waywall\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.clientInstance\.extensions\."\[definition 2-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/waywall.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.clientInstance.extensions."[definition 2-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/waywall\.nix, via option nixcraft\.client\.instance\.extensions\."\[definition 1-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/waywall.nix, via option nixcraft.client.instance.extensions."[definition 1-entry 1]")
 
 
 
@@ -4788,13 +4814,11 @@ null
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/waywall\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.clientInstance\.extensions\."\[definition 2-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/waywall.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.clientInstance.extensions."[definition 2-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/waywall\.nix, via option nixcraft\.client\.instance\.extensions\."\[definition 1-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/waywall.nix, via option nixcraft.client.instance.extensions."[definition 1-entry 1]")
 
 
 
 ## client\.shared
-
-
 
 This option has no description\.
 
@@ -4812,7 +4836,7 @@ attribute set
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.client\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/client.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.client.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/client\.nix, via option nixcraft\.client\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/client.nix, via option nixcraft.client.module)
 
 
 
@@ -4840,7 +4864,7 @@ strings concatenated with “\\n” *(read only)*
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/nixcraft\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/nixcraft.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/nixcraft\.nix, via option nixcraft\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/nixcraft.nix, via option nixcraft.module)
 
 
 
@@ -4856,7 +4880,7 @@ This option has no description\.
 submodule
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/nixcraft\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/nixcraft.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/nixcraft\.nix, via option nixcraft\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/nixcraft.nix, via option nixcraft.module)
 
 
 
@@ -4880,7 +4904,7 @@ absolute path
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/server\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.server\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/server.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.server.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/server\.nix, via option nixcraft\.server\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/server.nix, via option nixcraft.server.module)
 
 
 
@@ -4896,7 +4920,7 @@ This option has no description\.
 attribute set of (submodule)
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/server\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.server\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/server.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.server.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/server\.nix, via option nixcraft\.server\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/server.nix, via option nixcraft.server.module)
 
 
 
@@ -4928,7 +4952,7 @@ true
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/server-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.serverInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/server-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.serverInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/server\.nix, via option nixcraft\.server\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/server.nix, via option nixcraft.server.instance.module)
 
 
 
@@ -4952,7 +4976,7 @@ absolute path
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -4976,7 +5000,7 @@ strings concatenated with “\\n”
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -5008,7 +5032,7 @@ true
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/server-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.serverInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/server-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.serverInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/server\.nix, via option nixcraft\.server\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/server.nix, via option nixcraft.server.instance.module)
 
 
 
@@ -5024,7 +5048,7 @@ This option has no description\.
 submodule
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -5056,7 +5080,7 @@ true
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -5080,7 +5104,7 @@ package *(read only)*
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -5096,7 +5120,7 @@ This option has no description\.
 non-empty string
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -5120,7 +5144,7 @@ submodule
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/bwrap\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 1-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/bwrap.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 1-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/bwrap\.nix, via option nixcraft\.instance\.extensions\."\[definition 9-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/bwrap.nix, via option nixcraft.instance.extensions."[definition 9-entry 1]")
 
 
 
@@ -5152,7 +5176,7 @@ true
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/bwrap\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 1-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/bwrap.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 1-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/bwrap\.nix, via option nixcraft\.instance\.extensions\."\[definition 9-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/bwrap.nix, via option nixcraft.instance.extensions."[definition 9-entry 1]")
 
 
 
@@ -5176,7 +5200,7 @@ package
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/bwrap\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 1-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/bwrap.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 1-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/bwrap\.nix, via option nixcraft\.instance\.extensions\."\[definition 9-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/bwrap.nix, via option nixcraft.instance.extensions."[definition 9-entry 1]")
 
 
 
@@ -5200,7 +5224,7 @@ list of non-empty string
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/bwrap\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 1-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/bwrap.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 1-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/bwrap\.nix, via option nixcraft\.instance\.extensions\."\[definition 9-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/bwrap.nix, via option nixcraft.instance.extensions."[definition 9-entry 1]")
 
 
 
@@ -5224,7 +5248,7 @@ true
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/bwrap\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 1-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/bwrap.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 1-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/bwrap\.nix, via option nixcraft\.instance\.extensions\."\[definition 9-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/bwrap.nix, via option nixcraft.instance.extensions."[definition 9-entry 1]")
 
 
 
@@ -5258,7 +5282,7 @@ attribute set of (null or (list of (signed integer or string or absolute path)) 
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -5282,7 +5306,7 @@ list of non-empty string
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -5314,7 +5338,7 @@ true
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/fabric\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 2-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/fabric.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 2-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/fabric\.nix, via option nixcraft\.instance\.extensions\."\[definition 8-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/fabric.nix, via option nixcraft.instance.extensions."[definition 8-entry 1]")
 
 
 
@@ -5330,7 +5354,7 @@ This option has no description\.
 attribute set of (submodule) *(read only)*
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/fabric\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 2-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/fabric.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 2-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/fabric\.nix, via option nixcraft\.instance\.extensions\."\[definition 8-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/fabric.nix, via option nixcraft.instance.extensions."[definition 8-entry 1]")
 
 
 
@@ -5362,7 +5386,7 @@ true
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/fabric\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 2-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/fabric.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 2-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/fabric\.nix, via option nixcraft\.instance\.extensions\."\[definition 8-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/fabric.nix, via option nixcraft.instance.extensions."[definition 8-entry 1]")
 
 
 
@@ -5378,7 +5402,7 @@ This option has no description\.
 absolute path
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/fabric\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 2-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/fabric.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 2-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/fabric\.nix, via option nixcraft\.instance\.extensions\."\[definition 8-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/fabric.nix, via option nixcraft.instance.extensions."[definition 8-entry 1]")
 
 
 
@@ -5402,7 +5426,7 @@ false
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/fabric\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 2-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/fabric.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 2-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/fabric\.nix, via option nixcraft\.instance\.extensions\."\[definition 8-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/fabric.nix, via option nixcraft.instance.extensions."[definition 8-entry 1]")
 
 
 
@@ -5426,7 +5450,7 @@ null
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/fabric\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 2-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/fabric.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 2-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/fabric\.nix, via option nixcraft\.instance\.extensions\."\[definition 8-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/fabric.nix, via option nixcraft.instance.extensions."[definition 8-entry 1]")
 
 
 
@@ -5450,7 +5474,7 @@ non-empty string
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/fabric\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 2-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/fabric.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 2-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/fabric\.nix, via option nixcraft\.instance\.extensions\."\[definition 8-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/fabric.nix, via option nixcraft.instance.extensions."[definition 8-entry 1]")
 
 
 
@@ -5474,7 +5498,7 @@ attribute set *(read only)*
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/fabric\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 2-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/fabric.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 2-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/fabric\.nix, via option nixcraft\.instance\.extensions\."\[definition 8-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/fabric.nix, via option nixcraft.instance.extensions."[definition 8-entry 1]")
 
 
 
@@ -5490,7 +5514,7 @@ Minecraft version, or one of: latest-release, latest-snapshot
 one of “latest-release”, “latest-snapshot” or (Minecraft version)
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/fabric\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 2-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/fabric.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 2-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/fabric\.nix, via option nixcraft\.instance\.extensions\."\[definition 8-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/fabric.nix, via option nixcraft.instance.extensions."[definition 8-entry 1]")
 
 
 
@@ -5514,7 +5538,7 @@ value “latest” (singular enum) or (Fabric loader version)
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/fabric\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 2-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/fabric.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 2-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/fabric\.nix, via option nixcraft\.instance\.extensions\."\[definition 8-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/fabric.nix, via option nixcraft.instance.extensions."[definition 8-entry 1]")
 
 
 
@@ -5538,7 +5562,7 @@ attribute set of (submodule)
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/file\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/file.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 3-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/file\.nix, via option nixcraft\.instance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/file.nix, via option nixcraft.instance.extensions."[definition 7-entry 1]")
 
 
 
@@ -5570,7 +5594,7 @@ true
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/file\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/file.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 3-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/file\.nix, via option nixcraft\.instance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/file.nix, via option nixcraft.instance.extensions."[definition 7-entry 1]")
 
 
 
@@ -5594,7 +5618,7 @@ unspecified value *(read only)*
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/file\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/file.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 3-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/file\.nix, via option nixcraft\.instance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/file.nix, via option nixcraft.instance.extensions."[definition 7-entry 1]")
 
 
 
@@ -5618,7 +5642,7 @@ attribute set
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/file\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/file.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 3-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/file\.nix, via option nixcraft\.instance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/file.nix, via option nixcraft.instance.extensions."[definition 7-entry 1]")
 
 
 
@@ -5642,7 +5666,7 @@ unspecified value *(read only)*
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/file\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/file.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 3-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/file\.nix, via option nixcraft\.instance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/file.nix, via option nixcraft.instance.extensions."[definition 7-entry 1]")
 
 
 
@@ -5658,7 +5682,7 @@ This option has no description\.
 absolute path *(read only)*
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/file\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/file.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 3-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/file\.nix, via option nixcraft\.instance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/file.nix, via option nixcraft.instance.extensions."[definition 7-entry 1]")
 
 
 
@@ -5682,7 +5706,7 @@ false
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/file\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/file.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 3-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/file\.nix, via option nixcraft\.instance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/file.nix, via option nixcraft.instance.extensions."[definition 7-entry 1]")
 
 
 
@@ -5711,7 +5735,7 @@ one of “copy”, “copy-init”, “symlink”, “world”, “merge”
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/file\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/file.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 3-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/file\.nix, via option nixcraft\.instance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/file.nix, via option nixcraft.instance.extensions."[definition 7-entry 1]")
 
 
 
@@ -5735,7 +5759,7 @@ null
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/file\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/file.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 3-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/file\.nix, via option nixcraft\.instance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/file.nix, via option nixcraft.instance.extensions."[definition 7-entry 1]")
 
 
 
@@ -5759,7 +5783,7 @@ relative path *(read only)*
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/file\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/file.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 3-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/file\.nix, via option nixcraft\.instance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/file.nix, via option nixcraft.instance.extensions."[definition 7-entry 1]")
 
 
 
@@ -5783,7 +5807,7 @@ null
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/file\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/file.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 3-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/file\.nix, via option nixcraft\.instance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/file.nix, via option nixcraft.instance.extensions."[definition 7-entry 1]")
 
 
 
@@ -5809,7 +5833,7 @@ null
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/file\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/file.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 3-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/file\.nix, via option nixcraft\.instance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/file.nix, via option nixcraft.instance.extensions."[definition 7-entry 1]")
 
 
 
@@ -5825,7 +5849,7 @@ A value that will be transformed to the desired format when \.type is set
 (list of anything) or attribute set of anything or anything
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/file\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/file.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 3-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/file\.nix, via option nixcraft\.instance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/file.nix, via option nixcraft.instance.extensions."[definition 7-entry 1]")
 
 
 
@@ -5841,7 +5865,7 @@ This option has no description\.
 strings concatenated with “\\n” *(read only)*
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -5865,7 +5889,7 @@ string *(read only)*
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/server-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.serverInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/server-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.serverInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/server\.nix, via option nixcraft\.server\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/server.nix, via option nixcraft.server.instance.module)
 
 
 
@@ -5881,7 +5905,7 @@ This option has no description\.
 strings concatenated with “\\n” *(read only)*
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/file\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/file.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 3-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/file\.nix, via option nixcraft\.instance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/file.nix, via option nixcraft.instance.extensions."[definition 7-entry 1]")
 
 
 
@@ -5897,7 +5921,7 @@ This option has no description\.
 strings concatenated with “\\n” *(read only)*
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -5913,7 +5937,7 @@ This option has no description\.
 strings concatenated with “\\n” *(read only)*
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -5929,7 +5953,7 @@ This option has no description\.
 attribute set of (submodule) *(read only)*
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -5961,7 +5985,7 @@ true
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -5977,7 +6001,7 @@ This option has no description\.
 absolute path
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -6001,7 +6025,7 @@ false
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -6025,7 +6049,7 @@ null
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -6041,7 +6065,159 @@ This option has no description\.
 strings concatenated with “\\n” *(read only)*
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
+
+
+
+## server\.instances\.\<name>\.folia\.enable
+
+
+
+Whether to enable folia\.
+
+
+
+*Type:*
+boolean
+
+
+
+*Default:*
+
+```nix
+false
+```
+
+
+
+*Example:*
+
+```nix
+true
+```
+
+*Declared by:*
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/folia\.nix, via option nixcraft\.server\.instance\.extensions\."\[definition 4-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/folia.nix, via option nixcraft.server.instance.extensions."[definition 4-entry 1]")
+
+
+
+## server\.instances\.\<name>\.folia\._mainClass
+
+
+
+This option has no description\.
+
+
+
+*Type:*
+non-empty string *(read only)*
+
+
+
+*Default:*
+
+```nix
+"<inferred>"
+```
+
+*Declared by:*
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/folia\.nix, via option nixcraft\.server\.instance\.extensions\."\[definition 4-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/folia.nix, via option nixcraft.server.instance.extensions."[definition 4-entry 1]")
+
+
+
+## server\.instances\.\<name>\.folia\._serverJar
+
+
+
+This option has no description\.
+
+
+
+*Type:*
+package *(read only)*
+
+
+
+*Default:*
+
+```nix
+"serverJar"
+```
+
+*Declared by:*
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/folia\.nix, via option nixcraft\.server\.instance\.extensions\."\[definition 4-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/folia.nix, via option nixcraft.server.instance.extensions."[definition 4-entry 1]")
+
+
+
+## server\.instances\.\<name>\.folia\.buildNumber
+
+
+
+This option has no description\.
+
+
+
+*Type:*
+signed integer or non-empty string
+
+
+
+*Default:*
+
+```nix
+"<inferred>"
+```
+
+*Declared by:*
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/folia\.nix, via option nixcraft\.server\.instance\.extensions\."\[definition 4-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/folia.nix, via option nixcraft.server.instance.extensions."[definition 4-entry 1]")
+
+
+
+## server\.instances\.\<name>\.folia\.meta
+
+
+
+This option has no description\.
+
+
+
+*Type:*
+attribute set *(read only)*
+
+
+
+*Default:*
+
+```nix
+"meta"
+```
+
+*Declared by:*
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/folia\.nix, via option nixcraft\.server\.instance\.extensions\."\[definition 4-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/folia.nix, via option nixcraft.server.instance.extensions."[definition 4-entry 1]")
+
+
+
+## server\.instances\.\<name>\.folia\.minecraftVersion
+
+
+
+Folia server Minecraft version, or ‘latest’
+
+
+
+*Type:*
+value “latest” (singular enum) or (Folia server Minecraft version)
+
+
+
+*Default:*
+
+```nix
+"<inferred>"
+```
+
+*Declared by:*
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/folia\.nix, via option nixcraft\.server\.instance\.extensions\."\[definition 4-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/folia.nix, via option nixcraft.server.instance.extensions."[definition 4-entry 1]")
 
 
 
@@ -6073,7 +6249,7 @@ true
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 4-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 4-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge\.nix, via option nixcraft\.instance\.extensions\."\[definition 6-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge.nix, via option nixcraft.instance.extensions."[definition 6-entry 1]")
 
 
 
@@ -6097,7 +6273,7 @@ list of string *(read only)*
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 4-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 4-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge\.nix, via option nixcraft\.instance\.extensions\."\[definition 6-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge.nix, via option nixcraft.instance.extensions."[definition 6-entry 1]")
 
 
 
@@ -6113,7 +6289,7 @@ This option has no description\.
 attribute set of (submodule) *(read only)*
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 4-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 4-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge\.nix, via option nixcraft\.instance\.extensions\."\[definition 6-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge.nix, via option nixcraft.instance.extensions."[definition 6-entry 1]")
 
 
 
@@ -6145,7 +6321,7 @@ true
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 4-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 4-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge\.nix, via option nixcraft\.instance\.extensions\."\[definition 6-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge.nix, via option nixcraft.instance.extensions."[definition 6-entry 1]")
 
 
 
@@ -6161,7 +6337,7 @@ This option has no description\.
 absolute path
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 4-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 4-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge\.nix, via option nixcraft\.instance\.extensions\."\[definition 6-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge.nix, via option nixcraft.instance.extensions."[definition 6-entry 1]")
 
 
 
@@ -6185,7 +6361,7 @@ false
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 4-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 4-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge\.nix, via option nixcraft\.instance\.extensions\."\[definition 6-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge.nix, via option nixcraft.instance.extensions."[definition 6-entry 1]")
 
 
 
@@ -6209,7 +6385,7 @@ null
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 4-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 4-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge\.nix, via option nixcraft\.instance\.extensions\."\[definition 6-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge.nix, via option nixcraft.instance.extensions."[definition 6-entry 1]")
 
 
 
@@ -6225,7 +6401,7 @@ This option has no description\.
 attribute set of (submodule) *(read only)*
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 4-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 4-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge\.nix, via option nixcraft\.instance\.extensions\."\[definition 6-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge.nix, via option nixcraft.instance.extensions."[definition 6-entry 1]")
 
 
 
@@ -6257,7 +6433,7 @@ true
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 4-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 4-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge\.nix, via option nixcraft\.instance\.extensions\."\[definition 6-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge.nix, via option nixcraft.instance.extensions."[definition 6-entry 1]")
 
 
 
@@ -6273,7 +6449,7 @@ This option has no description\.
 absolute path
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 4-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 4-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge\.nix, via option nixcraft\.instance\.extensions\."\[definition 6-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge.nix, via option nixcraft.instance.extensions."[definition 6-entry 1]")
 
 
 
@@ -6297,7 +6473,7 @@ false
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 4-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 4-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge\.nix, via option nixcraft\.instance\.extensions\."\[definition 6-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge.nix, via option nixcraft.instance.extensions."[definition 6-entry 1]")
 
 
 
@@ -6321,7 +6497,7 @@ null
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 4-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 4-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge\.nix, via option nixcraft\.instance\.extensions\."\[definition 6-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge.nix, via option nixcraft.instance.extensions."[definition 6-entry 1]")
 
 
 
@@ -6345,7 +6521,7 @@ null
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 4-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 4-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge\.nix, via option nixcraft\.instance\.extensions\."\[definition 6-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge.nix, via option nixcraft.instance.extensions."[definition 6-entry 1]")
 
 
 
@@ -6369,7 +6545,7 @@ boolean *(read only)*
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 4-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 4-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge\.nix, via option nixcraft\.instance\.extensions\."\[definition 6-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge.nix, via option nixcraft.instance.extensions."[definition 6-entry 1]")
 
 
 
@@ -6393,7 +6569,7 @@ config.meta.sources.loaders.${config.version}
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 4-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 4-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge\.nix, via option nixcraft\.instance\.extensions\."\[definition 6-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge.nix, via option nixcraft.instance.extensions."[definition 6-entry 1]")
 
 
 
@@ -6420,7 +6596,7 @@ else "io.github.zekerzhayard.forgewrapper.installer.Main"
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 4-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 4-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge\.nix, via option nixcraft\.instance\.extensions\."\[definition 6-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge.nix, via option nixcraft.instance.extensions."[definition 6-entry 1]")
 
 
 
@@ -6444,7 +6620,7 @@ config.meta.loaders.installerLibraries or {}
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 4-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 4-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge\.nix, via option nixcraft\.instance\.extensions\."\[definition 6-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge.nix, via option nixcraft.instance.extensions."[definition 6-entry 1]")
 
 
 
@@ -6468,7 +6644,7 @@ config.meta.loaders.libraries
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 4-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 4-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge\.nix, via option nixcraft\.instance\.extensions\."\[definition 6-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge.nix, via option nixcraft.instance.extensions."[definition 6-entry 1]")
 
 
 
@@ -6484,7 +6660,7 @@ Path (relative to the instance dir) that exists once the server is installed\.
 string *(read only)*
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 4-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 4-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge\.nix, via option nixcraft\.instance\.extensions\."\[definition 6-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge.nix, via option nixcraft.instance.extensions."[definition 6-entry 1]")
 
 
 
@@ -6508,7 +6684,7 @@ list of string *(read only)*
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 4-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 4-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge\.nix, via option nixcraft\.instance\.extensions\."\[definition 6-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge.nix, via option nixcraft.instance.extensions."[definition 6-entry 1]")
 
 
 
@@ -6532,7 +6708,7 @@ attribute set *(read only)*
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 4-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 4-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge\.nix, via option nixcraft\.instance\.extensions\."\[definition 6-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge.nix, via option nixcraft.instance.extensions."[definition 6-entry 1]")
 
 
 
@@ -6548,7 +6724,7 @@ Minecraft version, or one of: latest-release, latest-snapshot
 one of “latest-release”, “latest-snapshot” or (Minecraft version)
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 4-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 4-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge\.nix, via option nixcraft\.instance\.extensions\."\[definition 6-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge.nix, via option nixcraft.instance.extensions."[definition 6-entry 1]")
 
 
 
@@ -6564,7 +6740,7 @@ Forge loader version, or ‘latest’
 value “latest” (singular enum) or (Forge loader version)
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 4-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/forge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 4-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge\.nix, via option nixcraft\.instance\.extensions\."\[definition 6-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/forge.nix, via option nixcraft.instance.extensions."[definition 6-entry 1]")
 
 
 
@@ -6588,7 +6764,7 @@ submodule
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/java\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 5-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/java.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 5-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/java\.nix, via option nixcraft\.instance\.extensions\."\[definition 5-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/java.nix, via option nixcraft.instance.extensions."[definition 5-entry 1]")
 
 
 
@@ -6604,7 +6780,7 @@ Java runtime package to use\.
 package
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/java\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 5-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/java.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 5-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/java\.nix, via option nixcraft\.instance\.extensions\."\[definition 5-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/java.nix, via option nixcraft.instance.extensions."[definition 5-entry 1]")
 
 
 
@@ -6628,7 +6804,7 @@ attribute set of (string or absolute path or package or signed integer or boolea
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/java\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 5-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/java.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 5-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/java\.nix, via option nixcraft\.instance\.extensions\."\[definition 5-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/java.nix, via option nixcraft.instance.extensions."[definition 5-entry 1]")
 
 
 
@@ -6652,7 +6828,7 @@ list of absolute path
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/java\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 5-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/java.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 5-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/java\.nix, via option nixcraft\.instance\.extensions\."\[definition 5-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/java.nix, via option nixcraft.instance.extensions."[definition 5-entry 1]")
 
 
 
@@ -6676,7 +6852,7 @@ list of non-empty string
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/java\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 5-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/java.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 5-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/java\.nix, via option nixcraft\.instance\.extensions\."\[definition 5-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/java.nix, via option nixcraft.instance.extensions."[definition 5-entry 1]")
 
 
 
@@ -6700,7 +6876,7 @@ string *(read only)*
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/java\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 5-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/java.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 5-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/java\.nix, via option nixcraft\.instance\.extensions\."\[definition 5-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/java.nix, via option nixcraft.instance.extensions."[definition 5-entry 1]")
 
 
 
@@ -6724,7 +6900,7 @@ list of string *(read only)*
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/java\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 5-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/java.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 5-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/java\.nix, via option nixcraft\.instance\.extensions\."\[definition 5-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/java.nix, via option nixcraft.instance.extensions."[definition 5-entry 1]")
 
 
 
@@ -6748,7 +6924,7 @@ null
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/java\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 5-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/java.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 5-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/java\.nix, via option nixcraft\.instance\.extensions\."\[definition 5-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/java.nix, via option nixcraft.instance.extensions."[definition 5-entry 1]")
 
 
 
@@ -6772,7 +6948,7 @@ null
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/java\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 5-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/java.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 5-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/java\.nix, via option nixcraft\.instance\.extensions\."\[definition 5-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/java.nix, via option nixcraft.instance.extensions."[definition 5-entry 1]")
 
 
 
@@ -6796,7 +6972,7 @@ null
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/java\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 5-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/java.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 5-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/java\.nix, via option nixcraft\.instance\.extensions\."\[definition 5-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/java.nix, via option nixcraft.instance.extensions."[definition 5-entry 1]")
 
 
 
@@ -6820,7 +6996,7 @@ null
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/java\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 5-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/java.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 5-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/java\.nix, via option nixcraft\.instance\.extensions\."\[definition 5-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/java.nix, via option nixcraft.instance.extensions."[definition 5-entry 1]")
 
 
 
@@ -6844,7 +7020,7 @@ null
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/java\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 5-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/java.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 5-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/java\.nix, via option nixcraft\.instance\.extensions\."\[definition 5-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/java.nix, via option nixcraft.instance.extensions."[definition 5-entry 1]")
 
 
 
@@ -6876,7 +7052,7 @@ true
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -6900,7 +7076,7 @@ attribute set of (submodule)
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -6932,7 +7108,7 @@ true
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -6956,13 +7132,11 @@ list of (string or absolute path or package)
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
 ## server\.instances\.\<name>\.launchPrefix\.\<name>\.envVars
-
-
 
 This option has no description\.
 
@@ -6990,7 +7164,7 @@ attribute set of (null or (list of (signed integer or string or absolute path)) 
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -7014,7 +7188,7 @@ string *(read only)*
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -7038,7 +7212,7 @@ signed integer
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -7062,7 +7236,7 @@ null or string
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -7078,7 +7252,7 @@ This option has no description\.
 submodule
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/lazymc\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.serverInstance\.extensions\."\[definition 1-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/lazymc.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.serverInstance.extensions."[definition 1-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/lazymc\.nix, via option nixcraft\.server\.instance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/lazymc.nix, via option nixcraft.server.instance.extensions."[definition 3-entry 1]")
 
 
 
@@ -7110,7 +7284,7 @@ true
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/lazymc\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.serverInstance\.extensions\."\[definition 1-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/lazymc.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.serverInstance.extensions."[definition 1-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/lazymc\.nix, via option nixcraft\.server\.instance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/lazymc.nix, via option nixcraft.server.instance.extensions."[definition 3-entry 1]")
 
 
 
@@ -7134,11 +7308,13 @@ package
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/lazymc\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.serverInstance\.extensions\."\[definition 1-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/lazymc.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.serverInstance.extensions."[definition 1-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/lazymc\.nix, via option nixcraft\.server\.instance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/lazymc.nix, via option nixcraft.server.instance.extensions."[definition 3-entry 1]")
 
 
 
 ## server\.instances\.\<name>\.lazymc\.settings
+
+
 
 This option has no description\.
 
@@ -7156,7 +7332,7 @@ attribute set
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/lazymc\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.serverInstance\.extensions\."\[definition 1-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/lazymc.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.serverInstance.extensions."[definition 1-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/lazymc\.nix, via option nixcraft\.server\.instance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/lazymc.nix, via option nixcraft.server.instance.extensions."[definition 3-entry 1]")
 
 
 
@@ -7180,7 +7356,7 @@ attribute set of (submodule)
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -7212,7 +7388,7 @@ true
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -7228,7 +7404,7 @@ This option has no description\.
 absolute path
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -7252,7 +7428,7 @@ false
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -7276,7 +7452,7 @@ null
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -7292,7 +7468,7 @@ This option has no description\.
 absolute path
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -7316,7 +7492,7 @@ attribute set *(read only)*
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -7340,7 +7516,7 @@ list of (absolute path or package)
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -7371,7 +7547,7 @@ submodule
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/mrpack\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 6-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/mrpack.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 6-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/mrpack\.nix, via option nixcraft\.instance\.extensions\."\[definition 4-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/mrpack.nix, via option nixcraft.instance.extensions."[definition 4-entry 1]")
 
 
 
@@ -7403,7 +7579,7 @@ true
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/mrpack\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 6-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/mrpack.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 6-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/mrpack\.nix, via option nixcraft\.instance\.extensions\."\[definition 4-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/mrpack.nix, via option nixcraft.instance.extensions."[definition 4-entry 1]")
 
 
 
@@ -7435,7 +7611,7 @@ true
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/mrpack\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 6-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/mrpack.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 6-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/mrpack\.nix, via option nixcraft\.instance\.extensions\."\[definition 4-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/mrpack.nix, via option nixcraft.instance.extensions."[definition 4-entry 1]")
 
 
 
@@ -7459,7 +7635,7 @@ attribute set
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/mrpack\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 6-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/mrpack.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 6-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/mrpack\.nix, via option nixcraft\.instance\.extensions\."\[definition 4-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/mrpack.nix, via option nixcraft.instance.extensions."[definition 4-entry 1]")
 
 
 
@@ -7483,7 +7659,7 @@ null
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/mrpack\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 6-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/mrpack.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 6-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/mrpack\.nix, via option nixcraft\.instance\.extensions\."\[definition 4-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/mrpack.nix, via option nixcraft.instance.extensions."[definition 4-entry 1]")
 
 
 
@@ -7499,7 +7675,7 @@ This option has no description\.
 package
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/mrpack\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 6-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/mrpack.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 6-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/mrpack\.nix, via option nixcraft\.instance\.extensions\."\[definition 4-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/mrpack.nix, via option nixcraft.instance.extensions."[definition 4-entry 1]")
 
 
 
@@ -7523,7 +7699,7 @@ null
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/mrpack\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 6-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/mrpack.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 6-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/mrpack\.nix, via option nixcraft\.instance\.extensions\."\[definition 4-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/mrpack.nix, via option nixcraft.instance.extensions."[definition 4-entry 1]")
 
 
 
@@ -7539,7 +7715,7 @@ Minecraft version, or one of: latest-release, latest-snapshot
 one of “latest-release”, “latest-snapshot” or (Minecraft version)
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/mrpack\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 6-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/mrpack.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 6-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/mrpack\.nix, via option nixcraft\.instance\.extensions\."\[definition 4-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/mrpack.nix, via option nixcraft.instance.extensions."[definition 4-entry 1]")
 
 
 
@@ -7563,7 +7739,7 @@ null
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/mrpack\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 6-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/mrpack.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 6-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/mrpack\.nix, via option nixcraft\.instance\.extensions\."\[definition 4-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/mrpack.nix, via option nixcraft.instance.extensions."[definition 4-entry 1]")
 
 
 
@@ -7595,7 +7771,7 @@ true
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/mrpack\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 6-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/mrpack.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 6-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/mrpack\.nix, via option nixcraft\.instance\.extensions\."\[definition 4-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/mrpack.nix, via option nixcraft.instance.extensions."[definition 4-entry 1]")
 
 
 
@@ -7619,7 +7795,7 @@ null
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/mrpack\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 6-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/mrpack.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 6-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/mrpack\.nix, via option nixcraft\.instance\.extensions\."\[definition 4-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/mrpack.nix, via option nixcraft.instance.extensions."[definition 4-entry 1]")
 
 
 
@@ -7653,7 +7829,7 @@ true
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -7685,7 +7861,7 @@ true
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 7-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge\.nix, via option nixcraft\.instance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge.nix, via option nixcraft.instance.extensions."[definition 3-entry 1]")
 
 
 
@@ -7709,7 +7885,7 @@ list of string *(read only)*
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 7-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge\.nix, via option nixcraft\.instance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge.nix, via option nixcraft.instance.extensions."[definition 3-entry 1]")
 
 
 
@@ -7725,7 +7901,7 @@ This option has no description\.
 attribute set of (submodule) *(read only)*
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 7-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge\.nix, via option nixcraft\.instance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge.nix, via option nixcraft.instance.extensions."[definition 3-entry 1]")
 
 
 
@@ -7757,7 +7933,7 @@ true
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 7-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge\.nix, via option nixcraft\.instance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge.nix, via option nixcraft.instance.extensions."[definition 3-entry 1]")
 
 
 
@@ -7773,7 +7949,7 @@ This option has no description\.
 absolute path
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 7-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge\.nix, via option nixcraft\.instance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge.nix, via option nixcraft.instance.extensions."[definition 3-entry 1]")
 
 
 
@@ -7797,7 +7973,7 @@ false
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 7-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge\.nix, via option nixcraft\.instance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge.nix, via option nixcraft.instance.extensions."[definition 3-entry 1]")
 
 
 
@@ -7821,7 +7997,7 @@ null
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 7-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge\.nix, via option nixcraft\.instance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge.nix, via option nixcraft.instance.extensions."[definition 3-entry 1]")
 
 
 
@@ -7837,7 +8013,7 @@ This option has no description\.
 attribute set of (submodule) *(read only)*
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 7-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge\.nix, via option nixcraft\.instance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge.nix, via option nixcraft.instance.extensions."[definition 3-entry 1]")
 
 
 
@@ -7869,7 +8045,7 @@ true
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 7-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge\.nix, via option nixcraft\.instance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge.nix, via option nixcraft.instance.extensions."[definition 3-entry 1]")
 
 
 
@@ -7885,7 +8061,7 @@ This option has no description\.
 absolute path
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 7-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge\.nix, via option nixcraft\.instance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge.nix, via option nixcraft.instance.extensions."[definition 3-entry 1]")
 
 
 
@@ -7909,7 +8085,7 @@ false
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 7-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge\.nix, via option nixcraft\.instance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge.nix, via option nixcraft.instance.extensions."[definition 3-entry 1]")
 
 
 
@@ -7933,7 +8109,7 @@ null
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 7-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge\.nix, via option nixcraft\.instance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge.nix, via option nixcraft.instance.extensions."[definition 3-entry 1]")
 
 
 
@@ -7957,7 +8133,7 @@ null
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 7-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge\.nix, via option nixcraft\.instance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge.nix, via option nixcraft.instance.extensions."[definition 3-entry 1]")
 
 
 
@@ -7981,7 +8157,7 @@ boolean *(read only)*
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 7-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge\.nix, via option nixcraft\.instance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge.nix, via option nixcraft.instance.extensions."[definition 3-entry 1]")
 
 
 
@@ -8005,7 +8181,7 @@ config.meta.sources.loaders.${config.version}
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 7-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge\.nix, via option nixcraft\.instance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge.nix, via option nixcraft.instance.extensions."[definition 3-entry 1]")
 
 
 
@@ -8032,7 +8208,7 @@ else "io.github.zekerzhayard.forgewrapper.installer.Main"
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 7-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge\.nix, via option nixcraft\.instance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge.nix, via option nixcraft.instance.extensions."[definition 3-entry 1]")
 
 
 
@@ -8056,7 +8232,7 @@ config.meta.loaders.installerLibraries or {}
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 7-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge\.nix, via option nixcraft\.instance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge.nix, via option nixcraft.instance.extensions."[definition 3-entry 1]")
 
 
 
@@ -8080,7 +8256,7 @@ config.meta.loaders.libraries
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 7-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge\.nix, via option nixcraft\.instance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge.nix, via option nixcraft.instance.extensions."[definition 3-entry 1]")
 
 
 
@@ -8096,7 +8272,7 @@ Path (relative to the instance dir) that exists once the server is installed\.
 string *(read only)*
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 7-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge\.nix, via option nixcraft\.instance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge.nix, via option nixcraft.instance.extensions."[definition 3-entry 1]")
 
 
 
@@ -8120,7 +8296,7 @@ list of string *(read only)*
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 7-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge\.nix, via option nixcraft\.instance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge.nix, via option nixcraft.instance.extensions."[definition 3-entry 1]")
 
 
 
@@ -8144,7 +8320,7 @@ attribute set *(read only)*
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 7-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge\.nix, via option nixcraft\.instance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge.nix, via option nixcraft.instance.extensions."[definition 3-entry 1]")
 
 
 
@@ -8160,7 +8336,7 @@ Minecraft version, or one of: latest-release, latest-snapshot
 one of “latest-release”, “latest-snapshot” or (Minecraft version)
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 7-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge\.nix, via option nixcraft\.instance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge.nix, via option nixcraft.instance.extensions."[definition 3-entry 1]")
 
 
 
@@ -8176,7 +8352,7 @@ NeoForge loader version, or ‘latest’
 value “latest” (singular enum) or (NeoForge loader version)
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/neoforge.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 7-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge\.nix, via option nixcraft\.instance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/neoforge.nix, via option nixcraft.instance.extensions."[definition 3-entry 1]")
 
 
 
@@ -8208,7 +8384,7 @@ true
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/server-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.serverInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/server-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.serverInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/server\.nix, via option nixcraft\.server\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/server.nix, via option nixcraft.server.instance.module)
 
 
 
@@ -8240,7 +8416,7 @@ true
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/paper\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.serverInstance\.extensions\."\[definition 2-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/paper.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.serverInstance.extensions."[definition 2-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/paper\.nix, via option nixcraft\.server\.instance\.extensions\."\[definition 2-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/paper.nix, via option nixcraft.server.instance.extensions."[definition 2-entry 1]")
 
 
 
@@ -8264,7 +8440,7 @@ non-empty string *(read only)*
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/paper\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.serverInstance\.extensions\."\[definition 2-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/paper.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.serverInstance.extensions."[definition 2-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/paper\.nix, via option nixcraft\.server\.instance\.extensions\."\[definition 2-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/paper.nix, via option nixcraft.server.instance.extensions."[definition 2-entry 1]")
 
 
 
@@ -8288,7 +8464,7 @@ package *(read only)*
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/paper\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.serverInstance\.extensions\."\[definition 2-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/paper.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.serverInstance.extensions."[definition 2-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/paper\.nix, via option nixcraft\.server\.instance\.extensions\."\[definition 2-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/paper.nix, via option nixcraft.server.instance.extensions."[definition 2-entry 1]")
 
 
 
@@ -8312,7 +8488,7 @@ signed integer or non-empty string
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/paper\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.serverInstance\.extensions\."\[definition 2-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/paper.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.serverInstance.extensions."[definition 2-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/paper\.nix, via option nixcraft\.server\.instance\.extensions\."\[definition 2-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/paper.nix, via option nixcraft.server.instance.extensions."[definition 2-entry 1]")
 
 
 
@@ -8336,7 +8512,7 @@ attribute set *(read only)*
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/paper\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.serverInstance\.extensions\."\[definition 2-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/paper.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.serverInstance.extensions."[definition 2-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/paper\.nix, via option nixcraft\.server\.instance\.extensions\."\[definition 2-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/paper.nix, via option nixcraft.server.instance.extensions."[definition 2-entry 1]")
 
 
 
@@ -8360,7 +8536,7 @@ one of “latest-release”, “latest-snapshot” or (Minecraft version)
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/paper\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.serverInstance\.extensions\."\[definition 2-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/paper.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.serverInstance.extensions."[definition 2-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/paper\.nix, via option nixcraft\.server\.instance\.extensions\."\[definition 2-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/paper.nix, via option nixcraft.server.instance.extensions."[definition 2-entry 1]")
 
 
 
@@ -8392,7 +8568,7 @@ true
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/file\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/file.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 3-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/file\.nix, via option nixcraft\.instance\.extensions\."\[definition 7-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/file.nix, via option nixcraft.instance.extensions."[definition 7-entry 1]")
 
 
 
@@ -8416,7 +8592,7 @@ strings concatenated with “\\n”
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -8448,7 +8624,7 @@ true
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/purpur\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.serverInstance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/purpur.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.serverInstance.extensions."[definition 3-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/purpur\.nix, via option nixcraft\.server\.instance\.extensions\."\[definition 1-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/purpur.nix, via option nixcraft.server.instance.extensions."[definition 1-entry 1]")
 
 
 
@@ -8472,7 +8648,7 @@ package *(read only)*
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/purpur\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.serverInstance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/purpur.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.serverInstance.extensions."[definition 3-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/purpur\.nix, via option nixcraft\.server\.instance\.extensions\."\[definition 1-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/purpur.nix, via option nixcraft.server.instance.extensions."[definition 1-entry 1]")
 
 
 
@@ -8496,7 +8672,7 @@ attribute set *(read only)*
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/purpur\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.serverInstance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/purpur.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.serverInstance.extensions."[definition 3-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/purpur\.nix, via option nixcraft\.server\.instance\.extensions\."\[definition 1-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/purpur.nix, via option nixcraft.server.instance.extensions."[definition 1-entry 1]")
 
 
 
@@ -8520,7 +8696,7 @@ one of “latest-release”, “latest-snapshot” or (Minecraft version)
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/purpur\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.serverInstance\.extensions\."\[definition 3-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/purpur.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.serverInstance.extensions."[definition 3-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/purpur\.nix, via option nixcraft\.server\.instance\.extensions\."\[definition 1-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/purpur.nix, via option nixcraft.server.instance.extensions."[definition 1-entry 1]")
 
 
 
@@ -8552,7 +8728,7 @@ true
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/quilt\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 8-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/quilt.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 8-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/quilt\.nix, via option nixcraft\.instance\.extensions\."\[definition 2-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/quilt.nix, via option nixcraft.instance.extensions."[definition 2-entry 1]")
 
 
 
@@ -8568,7 +8744,7 @@ This option has no description\.
 attribute set of (submodule) *(read only)*
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/quilt\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 8-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/quilt.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 8-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/quilt\.nix, via option nixcraft\.instance\.extensions\."\[definition 2-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/quilt.nix, via option nixcraft.instance.extensions."[definition 2-entry 1]")
 
 
 
@@ -8600,7 +8776,7 @@ true
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/quilt\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 8-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/quilt.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 8-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/quilt\.nix, via option nixcraft\.instance\.extensions\."\[definition 2-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/quilt.nix, via option nixcraft.instance.extensions."[definition 2-entry 1]")
 
 
 
@@ -8616,7 +8792,7 @@ This option has no description\.
 absolute path
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/quilt\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 8-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/quilt.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 8-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/quilt\.nix, via option nixcraft\.instance\.extensions\."\[definition 2-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/quilt.nix, via option nixcraft.instance.extensions."[definition 2-entry 1]")
 
 
 
@@ -8640,7 +8816,7 @@ false
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/quilt\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 8-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/quilt.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 8-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/quilt\.nix, via option nixcraft\.instance\.extensions\."\[definition 2-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/quilt.nix, via option nixcraft.instance.extensions."[definition 2-entry 1]")
 
 
 
@@ -8664,7 +8840,7 @@ null
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/quilt\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 8-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/quilt.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 8-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/quilt\.nix, via option nixcraft\.instance\.extensions\."\[definition 2-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/quilt.nix, via option nixcraft.instance.extensions."[definition 2-entry 1]")
 
 
 
@@ -8688,7 +8864,7 @@ non-empty string
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/quilt\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 8-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/quilt.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 8-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/quilt\.nix, via option nixcraft\.instance\.extensions\."\[definition 2-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/quilt.nix, via option nixcraft.instance.extensions."[definition 2-entry 1]")
 
 
 
@@ -8712,7 +8888,7 @@ attribute set *(read only)*
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/quilt\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 8-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/quilt.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 8-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/quilt\.nix, via option nixcraft\.instance\.extensions\."\[definition 2-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/quilt.nix, via option nixcraft.instance.extensions."[definition 2-entry 1]")
 
 
 
@@ -8728,7 +8904,7 @@ Minecraft version, or one of: latest-release, latest-snapshot
 one of “latest-release”, “latest-snapshot” or (Minecraft version)
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/quilt\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 8-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/quilt.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 8-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/quilt\.nix, via option nixcraft\.instance\.extensions\."\[definition 2-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/quilt.nix, via option nixcraft.instance.extensions."[definition 2-entry 1]")
 
 
 
@@ -8752,7 +8928,7 @@ value “latest” (singular enum) or (Quilt loader version)
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/quilt\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.extensions\."\[definition 8-entry 1]"](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/extensions/quilt.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.extensions."[definition 8-entry 1]")
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/quilt\.nix, via option nixcraft\.instance\.extensions\."\[definition 2-entry 1]"](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/extensions/quilt.nix, via option nixcraft.instance.extensions."[definition 2-entry 1]")
 
 
 
@@ -8784,7 +8960,7 @@ true
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -8808,7 +8984,7 @@ signed integer
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -8836,7 +9012,7 @@ list of absolute path
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -8860,7 +9036,7 @@ absolute path
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -8884,7 +9060,7 @@ list of absolute path
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -8908,7 +9084,7 @@ list of absolute path
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -8932,7 +9108,7 @@ null
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/server-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.serverInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/server-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.serverInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/server\.nix, via option nixcraft\.server\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/server.nix, via option nixcraft.server.instance.module)
 
 
 
@@ -8959,7 +9135,7 @@ submodule
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/server-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.serverInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/server-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.serverInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/server\.nix, via option nixcraft\.server\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/server.nix, via option nixcraft.server.instance.module)
 
 
 
@@ -8991,7 +9167,7 @@ true
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/server-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.serverInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/server-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.serverInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/server\.nix, via option nixcraft\.server\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/server.nix, via option nixcraft.server.instance.module)
 
 
 
@@ -9023,7 +9199,7 @@ true
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/server-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.serverInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/server-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.serverInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/server\.nix, via option nixcraft\.server\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/server.nix, via option nixcraft.server.instance.module)
 
 
 
@@ -9047,7 +9223,7 @@ one of “latest-release”, “latest-snapshot” or (Minecraft version)
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.genericInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/generic-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.genericInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic\.nix, via option nixcraft\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/generic.nix, via option nixcraft.instance.module)
 
 
 
@@ -9071,7 +9247,7 @@ null
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/server-instance\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.serverInstance\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/server-instance.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.serverInstance.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/server\.nix, via option nixcraft\.server\.instance\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/instance/server.nix, via option nixcraft.server.instance.module)
 
 
 
@@ -9095,6 +9271,6 @@ attribute set
 ```
 
 *Declared by:*
- - [/nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/server\.nix, via option perSystem, via option perSystem\.x86_64-linux\.nixcraft\.server\.module](file:///nix/store/kzn51gypd542v0xw85fjxkbdjfsq6vna-source/modules/server.nix, via option perSystem, via option perSystem.x86_64-linux.nixcraft.server.module)
+ - [/nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/server\.nix, via option nixcraft\.server\.module](file:///nix/store/bmxgqf8msid0i3jlb5g4c30j5zz93s4f-source/nix/server.nix, via option nixcraft.server.module)
 
 
