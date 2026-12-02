@@ -50,6 +50,12 @@ in {
         };
       };
 
+      glfw = lib.mkOption {
+        type = lib.types.nullOr lib.types.path;
+        default = null;
+        description = "Path to a custom GLFW shared library (.so)";
+      };
+
       # Hide these two option for now
       enableFastAssetDownload =
         (lib.mkEnableOption "fast asset downloading using fetchAssetsPy (hash needs to be provided)")
@@ -391,6 +397,8 @@ in {
         java.D."java.library.path" =
           lib.mkIf (lib.any (l: l.enable && l.native) (lib.attrValues config.finalLibraries))
           (flakeArgs.config.nixcraft.lib.builders.mkNativeLibDir pkgs {normalizedLibraries = config.finalLibraries;});
+
+        java.D."org.lwjgl.glfw.libname" = lib.mkIf (config.glfw != null) config.glfw;
 
         java.mainClass = lib.mkDefault config.meta.versionData.mainClass;
 

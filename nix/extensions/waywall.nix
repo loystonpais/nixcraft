@@ -76,19 +76,22 @@
 
       config = lib.mkMerge [
         (lib.mkIf config.waywall.enable (lib.mkMerge [
-          {
+          (let
             # Minecraft >= 26.1 uses bundled GLFW with native Wayland support via debug flags.
             # Older versions require the waywall-patched GLFW library.
-            java.D =
-              if (flakeArgs.config.nixcraft.lib.minecraftVersion.grEq config.version "26.1")
-              then {
-                "MC_DEBUG_ENABLED" = "";
-                "MC_DEBUG_PREFER_WAYLAND" = "";
-              }
-              else {
-                "org.lwjgl.glfw.libname" = "${defaultGlfw3Waywall}/lib/libglfw.so";
-              };
+            atLeast26-1 = flakeArgs.config.nixcraft.lib.minecraftVersion.grEq config.version "26.1";
+          in {
+            java.D = lib.mkIf atLeast26-1 {
+              "MC_DEBUG_ENABLED" = "";
+              "MC_DEBUG_PREFER_WAYLAND" = "";
+            };
 
+            glfw = lib.mkIf (!atLeast26-1) (
+              lib.mkDefault "${defaultGlfw3Waywall}/lib/libglfw.so"
+            );
+          })
+
+          {
             launchPrefix.waywall = {
               priority = lib.mkDefault 500;
               command = lib.concatLists [

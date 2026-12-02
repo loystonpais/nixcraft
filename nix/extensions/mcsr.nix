@@ -53,8 +53,7 @@
                 && flakeArgs.config.nixcraft.lib.minecraftVersion.grEq config.version "1.13"
                 && flakeArgs.config.nixcraft.lib.minecraftVersion.ls config.version "26.1"
               ) {
-                java.D."org.lwjgl.glfw.libname" =
-                  lib.mkForce "${pkgs.fetchurl approvedGlfw.${config.mcsr.glfwVersion}.${pkgs.stdenv.hostPlatform.system}}";
+                glfw = pkgs.fetchurl approvedGlfw.${config.mcsr.glfwVersion}.${pkgs.stdenv.hostPlatform.system};
               })
           ]))
         ];
