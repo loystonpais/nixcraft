@@ -138,20 +138,20 @@
                   "Java min memory can't be more than max memory"
                 );
               }
-
-              {
-                _module.check =
-                  lib.assertMsg (
-                    (javaConfig.mainClass != null && javaConfig.jar == null)
-                    || (javaConfig.jar != null && javaConfig.mainClass == null)
-                  )
-                  "Either .jar or .mainClass needs to be provided not both";
-              }
             ];
           });
           description = "Java runtime and execution settings.";
           default = {};
         };
+      };
+
+      config = {
+        _module.check =
+          lib.assertMsg (
+            (config.java.mainClass != null && config.java.jar == null)
+            || (config.java.jar != null && config.java.mainClass == null)
+          )
+          "Either .jar or .mainClass needs to be provided not both";
       };
     })
   ];
