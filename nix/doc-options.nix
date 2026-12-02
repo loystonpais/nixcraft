@@ -32,6 +32,27 @@
         pkgs.nixosOptionsDoc {
           options = builtins.removeAttrs evaluated.options ["_module"];
           warningsAreErrors = false;
+          transformOptions = opt:
+            opt
+            // {
+              declarations =
+                map (
+                  decl: let
+                    prefix = "${toString ../.}/";
+                    declStr = toString decl;
+                  in
+                    if lib.hasPrefix prefix declStr
+                    then let
+                      rel = lib.removePrefix prefix declStr;
+                      file = builtins.head (lib.splitString ", " rel);
+                    in {
+                      name = rel;
+                      url = "../${file}";
+                    }
+                    else decl
+                )
+                opt.declarations;
+            };
         };
     };
 
