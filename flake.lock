@@ -62,11 +62,11 @@
     "sources": {
       "flake": false,
       "locked": {
-        "lastModified": 1796993326,
-        "narHash": "sha256-WvQRUHWqeaK9coDTZPqgOPyiY/vXl7RE6ycB3qNd00A=",
+        "lastModified": 1797080280,
+        "narHash": "sha256-NLnxLveQVNnm07inTVGaupa50jef+txFtaooPEAzBTA=",
         "owner": "loystonpais",
         "repo": "minecraft-sources",
-        "rev": "bf6638e2f106b0c5e272dd2c8f832223bea70a66",
+        "rev": "8a8b84b232e8de3033465127f74bde31ac301a5b",
         "type": "github"
       },
       "original": {
